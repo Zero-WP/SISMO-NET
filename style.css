@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #0b1220;
+    color: #f1f5f9;
+    min-height: 100vh;
+}
+
+header {
+    background: #111e32;
+    padding: 28px 8%;
+    border-bottom: 1px solid #263750;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #38bdf8;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 6px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+section {
+    background: #142238;
+    border: 1px solid #263750;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 8px 25px #00000020;
+}
+
+section h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+.estado {
+    grid-column: span 2;
+    text-align: center;
+}
+
+#estadoSistema {
+    display: inline-block;
+    background: #123d32;
+    color: #4ade80;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.nivel {
+    margin-bottom: 15px;
+}
+
+#nivelVibracion {
+    font-size: 55px;
+    font-weight: bold;
+    color: #4ade80;
+}
+
+.nivel span:last-child {
+    color: #94a3b8;
+    font-size: 20px;
+}
+
+.barra {
+    height: 13px;
+    background: #263750;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+#barraNivel {
+    height: 100%;
+    width: 0%;
+    background: #22c55e;
+    border-radius: 20px;
+    transition: width 0.4s ease, background 0.4s ease;
+}
+
+#descripcionNivel {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.sensor {
+    background: #1c304a;
+    padding: 17px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border-left: 4px solid #22c55e;
+}
+
+.sensor h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.sensor p {
+    color: #4ade80;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.historial {
+    grid-column: span 2;
+}
+
+#ultimoEvento {
+    color: #94a3b8;
+    background: #1c304a;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 13px;
+    border-top: 1px solid #263750;
+}
+
+@media (max-width: 650px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .estado,
+    .historial {
+        grid-column: span 1;
+    }
+}

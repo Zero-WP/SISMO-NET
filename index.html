@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISMO.NET | Sistema de alerta sísmica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>SISMO.NET</h1>
+        <p>Sistema de monitoreo y alerta sísmica</p>
+    </header>
+
+    <main>
+        <section class="estado">
+            <h2>Estado del sistema</h2>
+            <p id="estadoSistema">Sistema en espera</p>
+        </section>
+
+        <section class="medidor">
+            <h2>Nivel de vibración</h2>
+            <div class="nivel">
+                <span id="nivelVibracion">0</span>
+                <span>/ 9</span>
+            </div>
+            <div class="barra">
+                <div id="barraNivel"></div>
+            </div>
+            <p id="descripcionNivel">Sin vibraciones detectadas</p>
+        </section>
+
+        <section class="sensores">
+            <h2>Monitoreo de sensores</h2>
+
+            <div class="sensor">
+                <h3>Sensor SW-420 N.º 1</h3>
+                <p id="sensor1">INACTIVO</p>
+            </div>
+
+            <div class="sensor">
+                <h3>Sensor SW-420 N.º 2</h3>
+                <p id="sensor2">INACTIVO</p>
+            </div>
+        </section>
+
+        <section class="historial">
+            <h2>Registro de actividad</h2>
+            <p id="ultimoEvento">No hay eventos registrados.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto educativo SISMO.NET</p>
+        <p>Sistema experimental de detección de vibraciones</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
